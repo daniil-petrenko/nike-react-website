@@ -1,0 +1,62 @@
+@theme {
+  /* ======================
+     Font sizes + line-height
+  ====================== */
+  --text-xs: 12px;
+  --leading-xs: 16px;
+
+  --text-sm: 14px;
+  --leading-sm: 20px;
+
+  --text-base: 16px;
+  --leading-base: 19.5px;
+
+  --text-lg: 18px;
+  --leading-lg: 21.94px;
+
+  --text-xl: 20px;
+  --leading-xl: 24.38px;
+
+  --text-2xl: 24px;
+  --leading-2xl: 29.26px;
+
+  --text-3xl: 28px;
+  --leading-3xl: 50px;
+
+  --text-4xl: 48px;
+  --leading-4xl: 58px;
+
+  --text-8xl: 96px;
+  --leading-8xl: 106px;
+
+  /* ======================
+     Fonts
+  ====================== */
+  --font-palanquin: 'Palanquin', sans-serif;
+  --font-montserrat: 'Montserrat', sans-serif;
+
+  /* ======================
+     Colors
+  ====================== */
+  --color-primary: #ECEEFF;
+  --color-coral-red: #FF6452;
+  --color-slate-gray: #6D6D6D;
+  --color-pale-blue: #F5F6FF;
+  --color-white-400: rgba(255, 255, 255, 0.8);
+
+  /* ======================
+     Shadows
+  ====================== */
+  --shadow-3xl: 0 10px 40px rgba(0, 0, 0, 0.1);
+
+  /* ======================
+     Background images
+  ====================== */
+  --bg-hero: url('assets/images/collection-background.svg');
+  --bg-card: url('assets/images/thumbnail-background.svg');
+
+  /* ======================
+     Breakpoints
+  ====================== */
+  --breakpoint-wide: 1440px;
+}
